@@ -1,0 +1,245 @@
+/* ��� `�TtX keyframes */
+@keyframes dance {
+  0% {
+    transform: translateY(0) rotate(0deg) scale(1);
+  }
+  10% {
+    transform: translateY(-20px) rotate(-5deg) scale(1.05);
+  }
+  20% {
+    transform: translateY(0) rotate(5deg) scale(1);
+  }
+  30% {
+    transform: translateY(-15px) rotate(-10deg) scale(0.95);
+  }
+  40% {
+    transform: translateY(0) rotate(10deg) scale(1.05);
+  }
+  50% {
+    transform: translateY(-25px) rotate(0deg) scale(1.1);
+  }
+  60% {
+    transform: translateY(0) rotate(-15deg) scale(1);
+  }
+  70% {
+    transform: translateY(-10px) rotate(15deg) scale(1.05);
+  }
+  80% {
+    transform: translateY(0) rotate(-5deg) scale(0.95);
+  }
+  90% {
+    transform: translateY(-20px) rotate(5deg) scale(1.05);
+  }
+  100% {
+    transform: translateY(0) rotate(0deg) scale(1);
+  }
+}
+
+/* 0� ݄ `�TtX */
+@keyframes sparkle {
+  0%, 100% {
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 40px rgba(255, 255, 255, 0.6);
+  }
+}
+
+/* �Lt ��| */
+.dancing-cat-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+  padding: 20px;
+}
+
+/* ��t �| */
+.cat-wrapper {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  backdrop-filter: blur(10px);
+  transition: all 0.3s ease;
+}
+
+.cat-wrapper.dancing {
+  animation: dance 2s ease-in-out infinite, sparkle 1.5s ease-in-out infinite;
+}
+
+/* ��t t�� */
+.cat-image {
+  width: 200px;
+  height: 200px;
+  filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.2));
+  transition: filter 0.3s ease;
+}
+
+.cat-wrapper.dancing .cat-image {
+  filter: drop-shadow(0 15px 30px rgba(0, 0, 0, 0.3));
+}
+
+/* �d �� */
+.control-button {
+  padding: 15px 40px;
+  font-size: 18px;
+  font-weight: 600;
+  color: white;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+  outline: none;
+}
+
+.control-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+}
+
+.control-button:active {
+  transform: translateY(0);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* App �Lt */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* � ��| */
+.title {
+  font-size: 3rem;
+  font-weight: 700;
+  color: white;
+  text-align: center;
+  margin-bottom: 20px;
+  text-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  animation: titleFloat 3s ease-in-out infinite;
+}
+
+@keyframes titleFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* 반응형 디자인 - 태블릿 */
+@media (max-width: 768px) {
+  .title {
+    font-size: 2.5rem;
+  }
+
+  .cat-image {
+    width: 180px;
+    height: 180px;
+  }
+
+  .cat-wrapper {
+    padding: 25px;
+  }
+
+  .control-button {
+    padding: 12px 35px;
+    font-size: 16px;
+  }
+
+  .dancing-cat-container {
+    gap: 30px;
+  }
+}
+
+/* 반응형 디자인 - 모바일 */
+@media (max-width: 480px) {
+  .title {
+    font-size: 2rem;
+    margin-bottom: 15px;
+  }
+
+  .cat-image {
+    width: 150px;
+    height: 150px;
+  }
+
+  .cat-wrapper {
+    padding: 20px;
+  }
+
+  .control-button {
+    padding: 10px 30px;
+    font-size: 14px;
+  }
+
+  .dancing-cat-container {
+    gap: 25px;
+    padding: 15px;
+  }
+
+  .app-container {
+    padding: 15px;
+  }
+
+  /* 모바일에서 애니메이션 강도 조절 */
+  @keyframes dance {
+    0% {
+      transform: translateY(0) rotate(0deg) scale(1);
+    }
+    10% {
+      transform: translateY(-15px) rotate(-5deg) scale(1.03);
+    }
+    20% {
+      transform: translateY(0) rotate(5deg) scale(1);
+    }
+    30% {
+      transform: translateY(-10px) rotate(-8deg) scale(0.97);
+    }
+    40% {
+      transform: translateY(0) rotate(8deg) scale(1.03);
+    }
+    50% {
+      transform: translateY(-18px) rotate(0deg) scale(1.05);
+    }
+    60% {
+      transform: translateY(0) rotate(-10deg) scale(1);
+    }
+    70% {
+      transform: translateY(-8px) rotate(10deg) scale(1.03);
+    }
+    80% {
+      transform: translateY(0) rotate(-5deg) scale(0.97);
+    }
+    90% {
+      transform: translateY(-15px) rotate(5deg) scale(1.03);
+    }
+    100% {
+      transform: translateY(0) rotate(0deg) scale(1);
+    }
+  }
+}
+
+/* 터치 디바이스 지원 */
+@media (hover: none) and (pointer: coarse) {
+  .control-button:hover {
+    transform: none;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  }
+
+  .control-button:active {
+    transform: scale(0.95);
+  }
+}

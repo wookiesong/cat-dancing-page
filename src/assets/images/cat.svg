@@ -1,0 +1,43 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- 왼쪽 귀 -->
+  <path d="M50 60 L40 20 L70 50 Z" fill="#FF9F66" stroke="#FF7F33" stroke-width="2"/>
+  <path d="M50 60 L45 30 L65 55 Z" fill="#FFD4B3"/>
+
+  <!-- 오른쪽 귀 -->
+  <path d="M150 60 L160 20 L130 50 Z" fill="#FF9F66" stroke="#FF7F33" stroke-width="2"/>
+  <path d="M150 60 L155 30 L135 55 Z" fill="#FFD4B3"/>
+
+  <!-- 얼굴 -->
+  <circle cx="100" cy="100" r="60" fill="#FF9F66" stroke="#FF7F33" stroke-width="2"/>
+
+  <!-- 얼굴 안쪽 흰색 -->
+  <ellipse cx="100" cy="110" rx="45" ry="40" fill="#FFE4CC"/>
+
+  <!-- 왼쪽 눈 -->
+  <ellipse cx="80" cy="90" rx="8" ry="12" fill="#2C3E50"/>
+  <circle cx="82" cy="88" r="3" fill="white"/>
+
+  <!-- 오른쪽 눈 -->
+  <ellipse cx="120" cy="90" rx="8" ry="12" fill="#2C3E50"/>
+  <circle cx="122" cy="88" r="3" fill="white"/>
+
+  <!-- 코 -->
+  <path d="M100 105 L95 110 L105 110 Z" fill="#FF7F33"/>
+
+  <!-- 입 -->
+  <path d="M100 110 Q90 120 85 115 M100 110 Q110 120 115 115" stroke="#FF7F33" stroke-width="2" fill="none" stroke-linecap="round"/>
+
+  <!-- 수염 왼쪽 -->
+  <line x1="50" y1="100" x2="20" y2="95" stroke="#2C3E50" stroke-width="1.5"/>
+  <line x1="50" y1="105" x2="20" y2="105" stroke="#2C3E50" stroke-width="1.5"/>
+  <line x1="50" y1="110" x2="20" y2="115" stroke="#2C3E50" stroke-width="1.5"/>
+
+  <!-- 수염 오른쪽 -->
+  <line x1="150" y1="100" x2="180" y2="95" stroke="#2C3E50" stroke-width="1.5"/>
+  <line x1="150" y1="105" x2="180" y2="105" stroke="#2C3E50" stroke-width="1.5"/>
+  <line x1="150" y1="110" x2="180" y2="115" stroke="#2C3E50" stroke-width="1.5"/>
+
+  <!-- 볼 -->
+  <circle cx="65" cy="110" r="8" fill="#FFB3B3" opacity="0.6"/>
+  <circle cx="135" cy="110" r="8" fill="#FFB3B3" opacity="0.6"/>
+</svg>
